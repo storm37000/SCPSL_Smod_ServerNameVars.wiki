@@ -20,6 +20,7 @@ Currently supported variables (place in your servers name):
 - $scientists_start - the amount of starting scientists
 - $scientists_counter - $scientists_escape/$scientist_start.
 - $scp_kills - number of people killed by scps.
+- $ntf_alive - number of NTF(including guards) that are alive.
 - $warhead_detonated - prints ☢ WARHEAD DETONATED ☢ if its gone off.
 - $round_duration - how logn the round has lasted in minute(s).
 - $round_number - number of current round since server start.
