@@ -2,7 +2,7 @@ Welcome to the SCPSL_Smod_ServerNameVars wiki!
 
 
 ## Server Name Variables
-Currently supported variables (place in your servers name):
+Currently supported variables (place in your `sm_server_name`):
 - `$player_count` (current number of connected players) EG: "$player_count playing!"
 - `$port` (the port of the current server) EG: "Welcome to SCPServer.com:$port"
 - `$ip` (the ip of the server) EG: "Welcome to SCPServer.com [$ip:$port]"
