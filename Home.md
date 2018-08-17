@@ -13,6 +13,7 @@ Currently supported variables (place in your `sm_server_name`):
 - `$scp_counter` - prints $scp_alive/$scp_start
 - `$scp_dead` - number of dead scps.
 - `$scp_zombies` - current number of zombies.
+- `$scp_kills` - number of people killed by scps.
 - `$classd_alive` - current number of class ds.
 - `$classd_escape` - how many class ds have escaped.
 - `$classd_start` - the amount of starting class ds.
@@ -23,7 +24,6 @@ Currently supported variables (place in your `sm_server_name`):
 - `$scientists_start` - the amount of starting scientists.
 - `$scientists_dead` - dead scientists since start of round.
 - `$scientists_counter` - $scientists_escape/$scientist_start.
-- `$scp_kills` - number of people killed by scps.
 - `$ntf_alive` - number of NTF(including guards) that are alive.
 - `$warhead_detonated` - prints ☢ WARHEAD DETONATED ☢ if its gone off.
 - `$round_duration` - how logn the round has lasted in minute(s).
