@@ -18,8 +18,10 @@ Currently supported variables (place in your `sm_server_name`):
 - `$classd_start` - the amount of starting class ds.
 - `$classd_dead` - dead classd since start of round.
 - `$classd_counter` - $classd_escape/$classd_start.
+- `$scientists_alive` - The number of scientists alive.
 - `$scientists_escape` - The number of scientists to escape so far.
-- `$scientists_start` - the amount of starting scientists
+- `$scientists_start` - the amount of starting scientists.
+- `$scientists_dead` - dead scientists since start of round.
 - `$scientists_counter` - $scientists_escape/$scientist_start.
 - `$scp_kills` - number of people killed by scps.
 - `$ntf_alive` - number of NTF(including guards) that are alive.
