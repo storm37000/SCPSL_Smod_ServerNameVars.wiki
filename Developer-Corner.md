@@ -5,7 +5,7 @@
 2. Create a method that returns a string, this will be the value that your custom var will show in the server name.
 
 3. Use:
-```
+```csharp
 if (PluginManager.Manager.FindEnabledPlugins("ServerNameVars").Count > 0){
     Smod.TestPlugin.addCustomVar("name", yourmethod, plugin); 
 }
