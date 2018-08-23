@@ -30,4 +30,4 @@ Currently supported variables (place in your `sm_server_name`):
 - `$round_number` - number of current round since server start.
 
 Example:
-![player count](https://user-images.githubusercontent.com/1520101/36029888-04689b5c-0de0-11e8-81cd-b1d458caf7e9.png)
+[![Capture.png](https://s19.postimg.cc/cdp41514z/Capture.png)](https://postimg.cc/image/ev0v8el1b/)
