@@ -1,7 +1,4 @@
-### Do you want your plugin to have its own custom server name variables?  If so it is very simple.
-
-***
-
+## Do you want your plugin to have its own custom server name variables?  If so it is very simple.
 1. Add this plugin's .dll as a reference in your project.
 
 2. Create a method that returns a string, this will be the value that your custom var will show in the server name.
