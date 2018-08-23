@@ -1,4 +1,6 @@
-Do you want your plugin to have its own custom server name variables?  If so it is very simple.
+### Do you want your plugin to have its own custom server name variables?  If so it is very simple.
+
+***
 
 1. Add this plugin's .dll as a reference in your project.
 
