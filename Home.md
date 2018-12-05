@@ -25,6 +25,7 @@ Currently supported variables (place in your `sm_server_name`):
 - `$scientists_dead` - dead scientists since start of round.
 - `$scientists_counter` - $scientists_escape/$scientist_start.
 - `$ntf_alive` - number of NTF(including guards) that are alive.
+- `$ci_alive` - number of Chaos Insurgency that are alive.
 - `$warhead_detonated` - prints ☢ WARHEAD DETONATED ☢ if its gone off.
 - `$round_duration` - how logn the round has lasted in minute(s).
 - `$round_number` - number of current round since server start.
