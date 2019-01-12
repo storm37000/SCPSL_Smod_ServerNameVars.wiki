@@ -29,6 +29,7 @@ Currently supported variables (place in your `sm_server_name`):
 - `$warhead_detonated` - prints ☢ WARHEAD DETONATED ☢ if its gone off.
 - `$round_duration` - how logn the round has lasted in minute(s).
 - `$round_number` - number of current round since server start.
+- `$914uses` - number of times scp914 has been used in the current round.
 
 Example:
 [![Capture.png](https://s19.postimg.cc/cdp41514z/Capture.png)](https://postimg.cc/image/ev0v8el1b/)
