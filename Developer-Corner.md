@@ -5,7 +5,7 @@
 
 3. Use below code to register your var.
 ```csharp
-if (PluginManager.Manager.FindEnabledPlugins("ServerNameVars").Count > 0){
+if (PluginManager.Manager.GetEnabledPlugins("ServerNameVars").Count > 0){
     ServerNameVars.addCustomVar("name", yourmethod, plugin); 
 }
 ```
