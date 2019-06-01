@@ -1,4 +1,4 @@
-**All of the WebSocketServer configs require a full server restart to take effect!**
+**All of the WebSocketServer configs require a full server restart for any changes to take effect!**
 ### Config
 Config Option | Value Type | Default Value | Description
 -- | :--: | :--: | --
